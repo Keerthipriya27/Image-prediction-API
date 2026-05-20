@@ -296,45 +296,6 @@ const Index = () => {
           </section>
         </div>
 
-        <section className="soft-panel rounded-[2rem] p-6 sm:p-8">
-          <div className="mb-6 flex items-center justify-between gap-4">
-            <div>
-              <p className="text-sm font-semibold uppercase tracking-[0.22em] text-slate-400">API Reference</p>
-              <h2 className="mt-2 text-2xl font-semibold text-white">Request examples</h2>
-            </div>
-            <div className="rounded-full bg-slate-800/80 px-4 py-2 text-xs uppercase tracking-[0.18em] text-slate-300">
-              REST ready
-            </div>
-          </div>
-
-          <div className="grid gap-4 lg:grid-cols-2">
-            <div>
-              <p className="mb-2 text-xs text-slate-400">Endpoint</p>
-              <pre className="code-block">POST {PREDICT_URL}</pre>
-              <p className="mt-4 mb-2 text-xs text-slate-400">Request body</p>
-              <pre className="code-block">{`{
-  "image": "<image URL or base64 data URL>"
-}`}</pre>
-            </div>
-            <div>
-              <p className="mb-2 text-xs text-slate-400">cURL example</p>
-              <pre className="code-block">{curlExample}</pre>
-              <p className="mt-4 mb-2 text-xs text-slate-400">Response shape</p>
-              <pre className="code-block">{`{
-  "success": true,
-  "model": "...",
-  "processing_time_ms": 1234,
-  "predictions": {
-    "caption": "...",
-    "labels": [{ "label": "...", "confidence": 0.95 }],
-    "categories": ["..."],
-    "dominant_colors": ["#rrggbb"],
-    "detected_text": "..."
-  }
-}`}</pre>
-            </div>
-          </div>
-        </section>
       </div>
     </div>
   );
