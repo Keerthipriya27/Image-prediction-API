@@ -1,0 +1,4 @@
+project_id = "xeojfqulesuerxtmzsil"
+
+[functions.predict-image]
+verify_jwt = false
